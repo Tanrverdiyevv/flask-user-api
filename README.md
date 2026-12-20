@@ -29,3 +29,6 @@ POST /users
 ```json
 {"name": "Leyla Aliyeva", "email": "leyla@mail.com", "age": 21, "role": "student"}
 ```
+
+## Status codes
+400 - wrong data, 404 - user not found, 409 - email already used.
